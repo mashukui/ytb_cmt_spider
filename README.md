@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 > 🔥 YouTube评论采集工具 / YouTube comment crawler GUI，支持批量视频评论采集、评论分页采集、CSV/JSON导出和日志记录。
