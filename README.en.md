@@ -1,6 +1,6 @@
 <div align="center">
 
-# ytb_cmt_spider
+# ytb_cmt_spider —— YouTube Comment Scraper
 
 [![Release](https://img.shields.io/github/v/release/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
