@@ -1,6 +1,6 @@
 <div align="center">
 
-# YouTube评论采集软件 · ytb_cmt_spider
+# YouTube评论采集软件 · YouTube Comment Scraper
 
 [![Release](https://img.shields.io/github/v/release/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
