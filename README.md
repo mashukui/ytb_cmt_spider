@@ -6,7 +6,7 @@
 
 </div>
 
-> ⚠️ **本仓库已停止更新。相关功能已整合进 [YouTube 聚合采集软件 youtube_one_spider](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
+> ⚠️ **本仓库已停止更新。相关功能已整合进 [YouTube聚合采集软件（youtube_one_spider）](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
