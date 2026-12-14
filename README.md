@@ -10,7 +10,7 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> 🔥 YouTube评论采集工具 / YouTube comment crawler GUI，支持批量视频的评论采集、Excel/JSON导出和日志记录。
+> 🔥 YouTube评论采集工具 / YouTube comment crawler GUI，支持批量视频的评论采集、Excel/JSON导出。
 >
 > 💡 支持 Windows / MacOS，无需配置python环境；仓库用于软件介绍、版本发布和问题反馈，完整源码暂不公开。
 >
