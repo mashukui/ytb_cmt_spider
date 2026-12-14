@@ -6,6 +6,8 @@
 
 </div>
 
+> ⚠️ **This repository is no longer maintained. Its features have been merged into [youtube_one_spider](https://github.com/mashukui/youtube_one_spider), an all-in-one YouTube collection tool with more features and active maintenance. Use the aggregate version instead.**
+
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
