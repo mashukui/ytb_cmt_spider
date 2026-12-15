@@ -120,7 +120,7 @@ The software collects data through web interfaces and does not require manually 
 | Quarterly pass | 3 months | 349 CNY | Medium-term collection needs |
 | Yearly pass | 1 year | 799 CNY | Long-term stable use |
 
-Purchase page: [https://mgnb.pro/product/youtube_cmt](https://mgnb.pro/product/youtube_cmt)
+Purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
 
 ## 🔐 License and Activation Rules
 
@@ -202,5 +202,5 @@ Users are solely responsible for risks and liabilities caused by improper use.
 ---
 
 <p align="center">
-More collection tools (Douyin / Xiaohongshu / Weibo / PGY / YouTube, 7 in total): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
+More collection tools (Douyin / Xiaohongshu / Weibo / PGY / YouTube): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
 </p>
