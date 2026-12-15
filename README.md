@@ -2,11 +2,11 @@
 
 # YouTube评论采集软件 · YouTube Comment Scraper
 
-[![Release](https://img.shields.io/github/v/release/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) [![最近更新](https://img.shields.io/github/release-date/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
+[![Release](https://img.shields.io/github/v/release/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) [![最近更新](https://img.shields.io/github/release-date/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS-blue?style=flat)
 
 </div>
 
-> ⚠️ **本仓库已停止更新。相关功能已整合进 [YouTube聚合采集软件（youtube_one_spider）](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
+> ⚠️ **本软件已下架，功能已整合进 [YouTube 聚合采集软件 youtube_one_spider](https://github.com/mashukui/youtube_one_spider)，功能更全面、维护更及时，推荐使用聚合版**。
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
@@ -16,7 +16,7 @@
 >
 > 💡 支持 Windows / MacOS，无需配置python环境；仓库用于软件介绍、版本发布和问题反馈，完整源码暂不公开。
 >
-> [⬇️下载最新版](https://github.com/mashukui/ytb_cmt_spider/releases/) | [🎬使用演示](https://www.bilibili.com/video/BV1qWUwBsEo9/) | [🏠产品主页](https://mashukui.github.io/ytb_cmt_spider/) | [💳开通使用](https://mgnb.pro/product/youtube)
+> [⬇️下载聚合版](https://github.com/mashukui/youtube_one_spider/releases/) | [🎬聚合版演示](https://www.bilibili.com/video/BV1oUC1zEEsu/) | [🏠聚合版主页](https://mashukui.github.io/youtube_one_spider/) | [💳开通聚合版](https://mgnb.pro/product/youtube)
 
 ## 👋 软件简介
 
@@ -44,7 +44,7 @@
 
 ## 🚀 快速开始
 
-1. 打开 [Releases](https://github.com/mashukui/ytb_cmt_spider/releases/) 下载最新版软件。
+1. 旧版已下架，请前往 [聚合版 Releases](https://github.com/mashukui/youtube_one_spider/releases/) 下载聚合版。
 2. 解压后运行对应系统的客户端。
 3. 登录软件账号（还没账号？[日卡 29 元起，支付秒开通](#-价格说明)）。
 4. 在 `目标视频.xlsx` 中批量填写YouTube视频链接。
@@ -63,7 +63,7 @@
 ### 评论采集
 
 软件提供 GUI 操作界面，可输入 YouTube 视频链接并启动评论采集任务。
-<img alt="爬油管评论软件v3 3" src="https://github.com/user-attachments/assets/af3caca6-f071-4377-871e-77e3d45a63bb" />
+<img alt="油管软件v3 3" src="https://github.com/user-attachments/assets/af3caca6-f071-4377-871e-77e3d45a63bb" />
 
 
 ### 数据导出
@@ -110,7 +110,7 @@
 
 软件通过接口请求采集数据，不依赖手动复制评论。采集过程中会持续保存结果，便于降低网络异常、账号状态变化或任务中断造成的数据损失。
 
-## 💰 价格说明
+## 💰 价格说明（旧版已停售）
 
 | 类型 | 使用期限 | 价格 | 适用场景 |
 | --- | --- | --- | --- |
@@ -119,13 +119,13 @@
 | 季卡 | 3 个月 | 349 元 | 中期采集需求 |
 | 年卡 | 1 年 | 799 元 | 长期稳定使用 |
 
-开通入口：https://mgnb.pro/product/youtube
+聚合版开通入口：https://mgnb.pro/product/youtube
 
 ## 🔐 授权规则
 
 - 软件采用账号密码登录（购买后获得手机号和密码），一机一码，一个账号仅支持一台电脑使用。
 - 一台电脑仅允许运行一个软件实例，不支持多开。
-- 软件由作者长期维护，后续版本通过 [GitHub Releases](https://github.com/mashukui/ytb_cmt_spider/releases/) 发布。
+- 旧版已下架，后续功能请使用 [YouTube 聚合采集软件](https://github.com/mashukui/youtube_one_spider)。
 
 ## 🕒 更新日志
 
@@ -134,7 +134,7 @@
 | v3.4 | 2026-10-16 | 兼容 youtu.be、youtube.com、/shorts/ 等更多链接格式；优化绑定算法，完善一机一码机制；新增网络超时友好提示；单个视频采集失败自动跳过；修复其他已知问题 |
 | v3.3 | 2026-03-24 | 新增用户注册入口；修复时间转换报错 |
 
-> 完整更新历史见 [Releases](https://github.com/mashukui/ytb_cmt_spider/releases)
+> 聚合版更新历史见 [Releases](https://github.com/mashukui/youtube_one_spider/releases/)
 
 ## ❓ 常见问题
 
@@ -144,7 +144,7 @@
 
 ### 软件更新需要重新购买吗？
 
-不需要。授权有效期内，后续版本均通过 [GitHub Releases](https://github.com/mashukui/ytb_cmt_spider/releases) 免费更新，下载最新版覆盖安装即可。
+旧版已下架。旧版安装包仍保留在旧仓库 Releases；新功能请使用 [YouTube 聚合采集软件](https://github.com/mashukui/youtube_one_spider)。
 
 ### 是否需要安装 Python？
 
@@ -190,10 +190,10 @@
 
 因使用者不当使用造成的风险和责任，由使用者自行承担。
 
-## 📦 获取软件
+## 📦 获取聚合版
 
-- GitHub Releases：[https://github.com/mashukui/ytb_cmt_spider/releases/](https://github.com/mashukui/ytb_cmt_spider/releases/)
-- 公众号 `老男孩的平凡之路` 后台回复:`爬油管评论`
+- 聚合版 GitHub Releases：[https://github.com/mashukui/youtube_one_spider/releases/](https://github.com/mashukui/youtube_one_spider/releases/)
+- 公众号 `老男孩的平凡之路` 后台回复:`油管`
 
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="https://github.com/user-attachments/assets/bf690fcd-ad81-496a-a6e3-ca14cbf63860" />
 

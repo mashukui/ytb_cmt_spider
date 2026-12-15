@@ -2,11 +2,11 @@
 
 # ytb_cmt_spider —— YouTube Comment Scraper
 
-[![Release](https://img.shields.io/github/v/release/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) [![Last Update](https://img.shields.io/github/release-date/mashukui/ytb_cmt_spider?style=flat)](https://github.com/mashukui/ytb_cmt_spider/releases) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
+[![Release](https://img.shields.io/github/v/release/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) [![Last Update](https://img.shields.io/github/release-date/mashukui/youtube_one_spider?style=flat)](https://github.com/mashukui/youtube_one_spider/releases/) ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=flat)
 
 </div>
 
-> ⚠️ **This repository is no longer maintained. Its features have been merged into [youtube_one_spider](https://github.com/mashukui/youtube_one_spider), an all-in-one YouTube collection tool with more features and active maintenance. Use the aggregate version instead.**
+> ⚠️ **This software has been discontinued. Its features are now part of [youtube_one_spider](https://github.com/mashukui/youtube_one_spider), an all-in-one YouTube collection tool with more features and active maintenance. Use the aggregate version instead.**
 
 <p align="center">
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
@@ -14,9 +14,9 @@
 
 > 🔥 YouTube comment collection tool / YouTube comment crawler GUI, supporting batch video comment collection, language detection, paginated comment collection, CSV/JSON export, and runtime logging.
 >
-> 💡 Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
+> 💡 Supports Windows/macOS with no Python environment required. This repository is kept for legacy documentation; use [youtube_one_spider](https://github.com/mashukui/youtube_one_spider) for the latest version.
 >
-> [⬇️Download Latest Release](https://github.com/mashukui/ytb_cmt_spider/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1qWUwBsEo9/) | [🏠Homepage](https://mashukui.github.io/ytb_cmt_spider/) | [💳Purchase Access](https://mgnb.pro/product/youtube)
+> [⬇️Download Aggregate Version](https://github.com/mashukui/youtube_one_spider/releases/) | [🎬Aggregate Demo](https://www.bilibili.com/video/BV1oUC1zEEsu/) | [🏠Aggregate Homepage](https://mashukui.github.io/youtube_one_spider/) | [💳Purchase Aggregate Version](https://mgnb.pro/product/youtube)
 
 
 ## 👋 Overview
@@ -45,7 +45,7 @@ It is suitable for the following scenarios:
 
 ## 🚀 Quick Start
 
-1. Open [Releases](https://github.com/mashukui/ytb_cmt_spider/releases/) and download the latest version.
+1. The standalone version is discontinued. Go to the [aggregate Releases](https://github.com/mashukui/youtube_one_spider/releases/) to download the aggregate version.
 2. Extract the package and run the client for your operating system.
 3. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#-pricing)).
 4. Batch-fill YouTube video links in `目标视频.xlsx`.
@@ -111,7 +111,7 @@ The software is developed in Python. Core modules include:
 
 The software collects data through web interfaces and does not require manually copying comments. During collection, results are incrementally saved to reduce data loss caused by network issues, account state changes, or task interruptions.
 
-## 💰 Pricing
+## 💰 Pricing (legacy — no longer sold)
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -120,13 +120,13 @@ The software collects data through web interfaces and does not require manually 
 | Quarterly pass | 3 months | 349 CNY | Medium-term collection needs |
 | Yearly pass | 1 year | 799 CNY | Long-term stable use |
 
-Purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
+Aggregate purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtube)
 
 ## 🔐 License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
-- The software is maintained by the author, and future versions will be published through [GitHub Releases](https://github.com/mashukui/ytb_cmt_spider/releases/).
+- The software is maintained by the author, and future versions will be published through [GitHub Releases](https://github.com/mashukui/youtube_one_spider/releases/).
 
 ## 🕒 Changelog
 
@@ -135,7 +135,7 @@ Purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/product/youtu
 | v3.4 | 2026-10-16 | Support for more input formats (youtu.be, youtube.com, /shorts/); improved device-binding algorithm; friendlier network-timeout dialog; skip failed videos without stopping the batch; other bug fixes |
 | v3.3 | 2026-03-24 | Added registration entry; fixed time conversion error |
 
-> For the full release history, see [Releases](https://github.com/mashukui/ytb_cmt_spider/releases)
+> For the aggregate release history, see [Releases](https://github.com/mashukui/youtube_one_spider/releases/)
 
 ## ❓ FAQ
 
@@ -145,7 +145,7 @@ Yes. Activation is bound to one computer per account. To switch devices, contact
 
 ### Do I need to purchase again for software updates?
 
-No. During the license period, all future versions are freely available on [GitHub Releases](https://github.com/mashukui/ytb_cmt_spider/releases). Just download the latest version and reinstall.
+The standalone version is discontinued. Old installers remain available in the legacy releases; use [youtube_one_spider](https://github.com/mashukui/youtube_one_spider) for new features.
 
 ### Do I need to install Python?
 
@@ -191,10 +191,10 @@ Do not use this software for:
 
 Users are solely responsible for risks and liabilities caused by improper use.
 
-## 📦 Get the Software
+## 📦 Get the Aggregate Version
 
-- GitHub Releases: [https://github.com/mashukui/ytb_cmt_spider/releases/](https://github.com/mashukui/ytb_cmt_spider/releases/)
-- Reply `爬油管评论` in the WeChat official account `老男孩的平凡之路`
+- Aggregate GitHub Releases: [https://github.com/mashukui/youtube_one_spider/releases/](https://github.com/mashukui/youtube_one_spider/releases/)
+- Reply `油管` in the WeChat official account `老男孩的平凡之路`
 
 <img width="573" height="196" alt="二维码-公众号放底部v4" src="https://github.com/user-attachments/assets/6113cb90-3f25-4e31-831d-52d4d7516596" />
 
