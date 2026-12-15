@@ -16,7 +16,7 @@
 >
 > 💡 Supports Windows/macOS with no Python environment required. This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available.
 >
-> [⬇️Download Latest Release](https://github.com/mashukui/ytb_cmt_spider/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1qWUwBsEo9/) | [🏠Homepage](https://mashukui.github.io/ytb_cmt_spider/) | [💳Purchase Access](https://mgnb.pro/product/youtube_cmt)
+> [⬇️Download Latest Release](https://github.com/mashukui/ytb_cmt_spider/releases/) | [🎬Video Demo](https://www.bilibili.com/video/BV1qWUwBsEo9/) | [🏠Homepage](https://mashukui.github.io/ytb_cmt_spider/) | [💳Purchase Access](https://mgnb.pro/product/youtube)
 
 
 ## 👋 Overview
