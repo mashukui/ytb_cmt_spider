@@ -119,7 +119,7 @@
 | 季卡 | 3 个月 | 349 元 | 中期采集需求 |
 | 年卡 | 1 年 | 799 元 | 长期稳定使用 |
 
-开通入口：https://mgnb.pro/product/youtube_cmt
+开通入口：https://mgnb.pro/product/youtube
 
 ## 🔐 授权规则
 
@@ -201,5 +201,5 @@
 ---
 
 <p align="center">
-更多采集工具（抖音 / 小红书 / 微博 / 蒲公英 / 油管等 7 款）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
+更多采集工具（抖音 / 小红书 / 微博 / 蒲公英 / 油管）：<a href="https://mgnb.pro">马哥数据采集工坊</a>
 </p>
