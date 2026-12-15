@@ -126,7 +126,7 @@ Aggregate purchase page: [https://mgnb.pro/product/youtube](https://mgnb.pro/pro
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
-- The software is maintained by the author, and future versions will be published through [GitHub Releases](https://github.com/mashukui/youtube_one_spider/releases/).
+- The standalone version is discontinued. New features are available in [youtube_one_spider](https://github.com/mashukui/youtube_one_spider).
 
 ## 🕒 Changelog
 

@@ -14,7 +14,7 @@
 
 > 🔥 YouTube评论采集工具 / YouTube comment crawler GUI，支持批量视频的评论采集、Excel/JSON导出。
 >
-> 💡 支持 Windows / MacOS，无需配置python环境；仓库用于软件介绍、版本发布和问题反馈，完整源码暂不公开。
+> 💡 支持 Windows / MacOS，无需配置python环境；本仓库仅保留旧版说明，新版请使用 [YouTube 聚合采集软件](https://github.com/mashukui/youtube_one_spider)。
 >
 > [⬇️下载聚合版](https://github.com/mashukui/youtube_one_spider/releases/) | [🎬聚合版演示](https://www.bilibili.com/video/BV1oUC1zEEsu/) | [🏠聚合版主页](https://mashukui.github.io/youtube_one_spider/) | [💳开通聚合版](https://mgnb.pro/product/youtube)
 
