@@ -16,7 +16,7 @@
 >
 > 💡 支持 Windows / MacOS，无需配置python环境；仓库用于软件介绍、版本发布和问题反馈，完整源码暂不公开。
 >
-> [⬇️下载最新版](https://github.com/mashukui/ytb_cmt_spider/releases/) | [🎬使用演示](https://www.bilibili.com/video/BV1qWUwBsEo9/) | [🏠产品主页](https://mashukui.github.io/ytb_cmt_spider/) | [💳开通使用](https://mgnb.pro/product/youtube_cmt)
+> [⬇️下载最新版](https://github.com/mashukui/ytb_cmt_spider/releases/) | [🎬使用演示](https://www.bilibili.com/video/BV1qWUwBsEo9/) | [🏠产品主页](https://mashukui.github.io/ytb_cmt_spider/) | [💳开通使用](https://mgnb.pro/product/youtube)
 
 ## 👋 软件简介
 
